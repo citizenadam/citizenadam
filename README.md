@@ -1,4 +1,4 @@
-Hey, I'm Adam! 🚀
+Hey, I'm Adam! 
 
 I'm a full-stack engineer and AI tinkerer with a passion for solving real-world problems through technology. Over the years and 100+ repositories, I've gone from building production apps that generate income, observability stacks and tools and integrating AI into everything in between.
 
